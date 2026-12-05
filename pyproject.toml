@@ -53,12 +53,11 @@ dependencies = [
     "Pillow",
     "protobuf",
     "openai",
-    "flash_attn==2.7.3"
-
 ]
 
 [project.optional-dependencies]
 train = ["deepspeed", "ninja", "wandb"]
+gpu = ["flash-attn==2.7.3"]
 
 [project.urls]
 "Homepage" = "https://starvector.github.io"
